@@ -65,7 +65,7 @@ const page3Products = [
 const page4Products = [];
 const page5Products = [];
 const page6Products = [
-  { number: '6-1', title: '현아 7년 추천템 체리향 차량용 방향제', partner: '쿠팡', image: './images/체리방향제.png', alt: '현아 7년 추천템 체리향 차량용 방향제', url: 'https://link.coupang.com/a/jmsrr3J1Oe' }
+  { number: '6-1', title: '현아 7년 추천템 | 체리향 차량용 방향제', partner: '쿠팡', image: './images/체리방향제.png', alt: '현아 7년 추천템 체리향 차량용 방향제', url: 'https://link.coupang.com/a/jmsrr3J1Oe' }
 ];
 const page7Products = [
   { number: '7-1', title: '안전을 고려한 접이식문 | 냉난방 에너지 절감 · 공간분리', partner: '네이버', image: './images/홀딩도어.png', alt: '아이 손끼임 방지 & 방풍 접이식 문 (미송 이중홀딩도어)', url: 'https://naver.me/xbK2oonR' }
