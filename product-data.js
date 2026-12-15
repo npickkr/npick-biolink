@@ -21,7 +21,7 @@ const page3Products = [
   { number: '3-7', title: '수저세트', partner: '네이버', image: './images/수저1.jpg', alt: '수저세트', url: 'https://naver.me/5homGEN7' },
   { number: '3-7', title: '수저세트', partner: '쿠팡', image: './images/수저2.jpg', alt: '수저세트', url: 'https://link.coupang.com/a/ikBB2ulige' },
   { number: '3-7', title: '수저세트', partner: '네이버', image: './images/수저3.png', alt: '수저세트', url: 'https://naver.me/xnO2xnrl' },
-  { number: '3-8', title: '온도감지 빨대컵', partner: '네이버', image: './images/물컵1.jpg', alt: '온도감지 빨대컵', url: 'https://naver.me/GEdvKaXR' },
+  { number: '3-8', title: '온도감지 빨대컵', partner: '네이버', image: './images/물컵1.png', alt: '온도감지 빨대컵', url: 'https://naver.me/GEdvKaXR' },
   { number: '3-8', title: '자기주도 빨대컵', partner: '네이버', image: './images/물컵2.jpg', alt: '자기주도 빨대컵', url: 'https://naver.me/FTdvFXfV' },
   { number: '3-8', title: '각인 텀블러', partner: '쿠팡', image: './images/물컵3.png', alt: '각인 텀블러', url: 'https://link.coupang.com/a/ikBSNSAri8' },
   { number: '3-9', title: '네임 칫솔(24개월~)', partner: '네이버', image: './images/칫솔1.jpg', alt: '네임 칫솔(24개월~)', url: 'https://naver.me/FfsnbB4h' },
