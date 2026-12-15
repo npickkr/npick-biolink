@@ -48,7 +48,7 @@ const page3Products = [
   { number: '3-16', title: '배경 없는 스티커', partner: '쿠팡', image: './images/스티커2.jpg', alt: '배경 없는 스티커', url: 'https://link.coupang.com/a/ikCprxkWA0' },
   { number: '3-17', title: '엠보 촉촉 물티슈', partner: '네이버', image: './images/물티슈1.jpg', alt: '엠보 촉촉 물티슈', url: 'https://naver.me/FyAwM2vK' },
   { number: '3-17', title: '생분해 물티슈', partner: '네이버', image: './images/물티슈2.jpg', alt: '생분해 물티슈', url: 'https://naver.me/GdThAyMC' },
-  { number: '3-17', title: '영유아 물티슈', partner: '쿠팡', image: './images/물티슈3.jpg', alt: '영유아 물티슈', url: 'https://link.coupang.com/a/ikCTpko2NM' },
+  { number: '3-17', title: '영유아 물티슈', partner: '쿠팡', image: './images/물티슈3.jpg', alt: '영유아 물티슈', url: 'https://link.coupang.com/a/juPRglgptQ' },
   { number: '3-18', title: '뚜껑+식판 세트', partner: '쿠팡', image: './images/식판_대표사진.jpg', alt: '뚜껑+식판 세트', url: 'https://link.coupang.com/a/inUHp7jMBw' },
   { number: '3-19', title: '실리콘 턱받이', partner: '쿠팡', image: './images/턱받이.jpg', alt: '실리콘 턱받이', url: 'https://link.coupang.com/a/ikwjuIKOWa' },
   { number: '3-20', title: '비건 보습 로션', partner: '네이버', image: './images/로션1.jpg', alt: '비건 보습 로션', url: 'https://naver.me/GkIHup5q' },
